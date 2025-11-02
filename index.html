@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora + Filtrar Pares</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calc-container">
+    <h2>Calculadora</h2>
+    <input type="number" id="valor1" placeholder="Digite o 1º número"><br>
+    <input type="number" id="valor2" placeholder="Digite o 2º número"><br>
+    <button onclick="soma()">+</button>
+    <button onclick="subtracao()">−</button>
+    <button onclick="multiplicacao()">×</button>
+    <button onclick="divisao()">÷</button>
+    <p id="resultado"></p>
+  </div>
+
+  <div class="calc-container" style="margin-top:20px;">
+    <h2>Filtrar números pares</h2>
+    <p id="arrayOriginal">Array :  1,2,3,4,5,6,7,8,9,10</p>
+    <button onclick=filtrarPares() id="botaoFiltrar">Filtrar pares</button>
+    <button onclick=CalcMedia() id="botaoMedia">Calc Média</button>
+    <p id="resultadoFiltro"></p> 
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
